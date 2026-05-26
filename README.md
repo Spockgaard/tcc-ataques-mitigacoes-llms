@@ -148,7 +148,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ```bash
 git clone https://github.com/Spockgaard/tcc-ataques-mitigacoes-llms.git
-cd tcc_experimento
+cd tcc-ataques-mitigacoes-llms
 ```
 
 ### 2. Configure as credenciais
