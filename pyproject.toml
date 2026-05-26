@@ -1,0 +1,13 @@
+[project]
+name = "tcc-experimento"
+version = "0.1.0"
+description = "Experimento controlado: Jailbreak e Prompt Injection em LLMs (TCC UNIVESP 2026)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+# Nenhuma dependência de desenvolvimento necessária para o experimento
